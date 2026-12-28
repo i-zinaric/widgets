@@ -1,0 +1,328 @@
+{
+  "exportType" : "fusionWidgets",
+  "exportVersion" : 1,
+  "widgets" : [
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "BBC Culture’s 100 Greatest Foreign-language Films",
+          "listSlug" : "bbc-culture-s-100-greatest-foreign-language-films",
+          "traktId" : 21738433,
+          "username" : "majeed_pk"
+        }
+      },
+      "id" : "trakt.805DD19B-1EC3-4351-8021-BD482DF307A6",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "BBC Culture’s 100 Greatest Foreign-language Films",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "BFI: Directors Greatest Films",
+          "listSlug" : "bfi-directors-greatest-films",
+          "traktId" : 37836092,
+          "username" : "yyppee"
+        }
+      },
+      "id" : "trakt.F16D3A18-A027-4BD6-98A2-F667BD77A820",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "BFI: Directors Greatest Films",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "BFI's Top 100 Documentary Films",
+          "listSlug" : "bfi-s-top-100-documentary-films",
+          "traktId" : 21873222,
+          "username" : "majeed_pk"
+        }
+      },
+      "id" : "trakt.8D500AB1-3073-49E3-ADC3-565266F92DAB",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "BFI's Top 100 Documentary Films",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Rolling Stone's 100 Greatest TV Shows of All Time",
+          "listSlug" : "rolling-stone-s-100-greatest-tv-shows-of-all-time",
+          "traktId" : 2748259,
+          "username" : "Redouaaane"
+        }
+      },
+      "id" : "trakt.59425175-1F57-4C7A-964F-035AAA3D596E",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Rolling Stone's 100 Greatest TV Shows of All Time",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Rotten Tomatoes’ 75 Best Western Movies of All Time copy",
+          "listSlug" : "rotten-tomatoes-75-best-western-movies-of-all-time-copy",
+          "sortBy" : "title",
+          "sortHow" : "asc",
+          "traktId" : 4598167,
+          "username" : "palmscan"
+        }
+      },
+      "id" : "trakt.82BC5036-0AD1-4169-BCE3-58CB9B529C2F",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Rotten Tomatoes’ 75 Best Western Movies of All Time",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "ANIMATION: Charlie Brown (Peanuts) Collection",
+          "listSlug" : "animation-charlie-brown-peanuts-collection",
+          "sortBy" : "released",
+          "sortHow" : "asc",
+          "traktId" : 22517644,
+          "username" : "Krissykk"
+        }
+      },
+      "id" : "trakt.8B083860-5F62-4458-9114-E0B3E43D50A9",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Charlie Brown",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "1960s",
+          "listSlug" : "1960s",
+          "sortBy" : "random",
+          "sortHow" : "asc",
+          "traktId" : 11548666,
+          "username" : "brandonnwhite"
+        }
+      },
+      "id" : "trakt.DAF09965-9A8E-4885-8B4E-E2EB441AED8B",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "1960s",
+      "type" : "row.classic"
+    },
+    {
+      "dataSource" : {
+        "kind" : "collection",
+        "payload" : {
+          "items" : [
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Alternative Music Documentaries",
+                    "listSlug" : "alternative-music-documentaries",
+                    "traktId" : 22244677,
+                    "username" : "dossdaz"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "80B102A2-9D0E-4DC8-8F7B-D09554AF4E8A",
+              "imageAspect" : "square",
+              "title" : "Alternative Music Documentaries"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Music Docs :musical_keyboard:",
+                    "listSlug" : "music-docs-musical_keyboard",
+                    "traktId" : 20209839,
+                    "username" : "mierzwiak"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "44B12DF2-DF42-4B6A-9F07-33BD8D15D1F0",
+              "imageAspect" : "square",
+              "title" : "Music Docs"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Music Concerts & Documentaries",
+                    "listSlug" : "music-concerts-documentaries",
+                    "traktId" : 21190773,
+                    "username" : "y0dase"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "C3523943-D7BD-413A-9A28-24B563292D1B",
+              "imageAspect" : "square",
+              "title" : "Music Concerts and Documentaries"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "About music",
+                    "listSlug" : "about-music",
+                    "traktId" : 2482294,
+                    "username" : "additup"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "ECE8610F-881E-4CB6-BBD4-44096E4F64E8",
+              "imageAspect" : "square",
+              "title" : "About music"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Music Documentaries",
+                    "listSlug" : "music-documentaries",
+                    "traktId" : 23815522,
+                    "username" : "maciejk"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "89198EF3-1B2E-415D-BE10-EB5E58852C0E",
+              "imageAspect" : "square",
+              "title" : "Music Documentaries"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Psychedelic",
+                    "listSlug" : "psychedelic",
+                    "traktId" : 28445075,
+                    "username" : "velvetdelusion"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "85216CC6-AC1F-4A6C-9FB1-798E1B4FF1A1",
+              "imageAspect" : "square",
+              "title" : "Psychedelic"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "Vogue's 71 Best Documentaries of All Time",
+                    "listSlug" : "vogue-s-71-best-documentaries-of-all-time",
+                    "traktId" : 21025246,
+                    "username" : "dguerra12"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "F0E5B655-0966-4766-80F8-14AAC4F8BAD9",
+              "imageAspect" : "square",
+              "title" : "Vogue's 71 Best Doc of All Time"
+            },
+            {
+              "dataSources" : [
+                {
+                  "kind" : "traktList",
+                  "payload" : {
+                    "listName" : "The Documentary Blog’s Top 50 Documentaries of the Decade",
+                    "listSlug" : "the-documentary-blog-s-top-50-documentaries-of-the-decade",
+                    "traktId" : 801580,
+                    "username" : "sp1ti"
+                  }
+                }
+              ],
+              "hideTitle" : false,
+              "id" : "37B3352E-0188-4DC9-A08E-B6BCBA4F99AB",
+              "imageAspect" : "square",
+              "title" : "Top 50 Docs of the Decade"
+            }
+          ]
+        }
+      },
+      "id" : "collection.C9C89EF2-AD07-4FA2-89B7-C68B40B639E0",
+      "title" : "Trakt Lists Docs",
+      "type" : "collection.row"
+    }
+  ]
+}
